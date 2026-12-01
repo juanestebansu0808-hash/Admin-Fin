@@ -1,17 +1,17 @@
-const modelo = require("../models/gastos.model")
+const modelo = require("../models/gastos.model");
 
 class GastosController {
-
     static async obtenerGastos(req, res) {
-        const gastos = await modelo.ObtenerGastos()
-        return res.json(gastos)
+        const gastos = await modelo.ObtenerGastos();
+        return res.json(gastos);
     }
 
     static async obtenerRegistros(req, res) {
-        const registros = await modelo.ObtenerRegistros() 
-        return res.json(registros) 
-        (datos)
+        const registros = await modelo.ObtenerRegistros();
+        return res.json(registros);
     }
 }
 
-module.exports = GastosControllernos
+module.exports = GastosController;
+
+

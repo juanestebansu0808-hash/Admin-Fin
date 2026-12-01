@@ -33,7 +33,7 @@ body {
 
 .Padre {
     background-color: var(--bg-tarjeta);
-    width: 390px;          
+    width: 550px;          
     padding: 30px;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
@@ -123,10 +123,14 @@ margin-bottom: 20px;
     font-size: 16px;
 }
 
-.info-gasto .categoria-texto {
-    color: #a0aec0;
-    font-size: 13px;
+.info-gasto {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
 }
+
 
 .acciones button {
     background-color: rgb(2, 98, 111); 
