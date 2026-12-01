@@ -1,13 +1,12 @@
-const mysql = require("mysql2")
+const mysql = require("mysql2");
 
 const pool = mysql.createPool({
-
-host: 'localhost',
+host: '127.0.0.1',
 user: 'root',
 password: '',
-port : 3306,
+    port: 3304,
 database: 'interfaz'
-})
+});
 
-module.exports = pool.promise()
+module.exports = pool.promise();
 

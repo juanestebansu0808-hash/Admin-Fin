@@ -1,79 +1,55 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Administracion de Finanzas</title>
+    <title>Administración de Finanzas</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <div class="Padre"> 
 
-<div class="hijo">
-    <h2>Administracion De Gastos</h2>
-    <P class="subtitulo">Registra tus ingresos y gastos con claridad y estilo</P>
+  <div class="hijo">
+    <h2>Administración De Gastos</h2>
+    <p class="subtitulo">Registra tus ingresos y gastos con claridad y estilo</p>
     
-    <label for="">Ingresa un monto</label>
-    <input type="number" name="id" placeholder="Monto $">
+    <label for="Monto">Ingresa un monto</label>
+    <input type="number" id="Monto" name="monto" placeholder="Monto $">
 
-    <label for="">Fecha</label>
-    <input type="date" id="Fecha"  name="Fecha">
-     
+    <label for="Fecha">Fecha</label>
+    <input type="date" id="Fecha" name="Fecha">
 
-    <label id="Categoria" for="Categoria">Categoria</label>
+    <label for="Categoria">Categoría</label>
     <select name="Categoria" id="Categoria">
-        <option value="" disabled selected></option>
+      <option value="" disabled selected>Selecciona una categoría</option>
+    </select>
 
+    <button id="elBoton">GUARDAR</button>
+  </div>
+  <hr>
 
+  <div class="hijo">
+    <h3>Movimientos registrados</h3>
 
-</select>
-
-
-<button id="elBoton">GUARDAR</button>
-</div>
-<hr>
-
-<div class="hijo">
-
- <h3>Movimientos registrados</h3>
-            
-            
-<div class="registro ingreso">
-<div class="info-gasto">
- <span class="monto">$250.000</span>
- <span class="categoria-texto">Salario</span>
-</div>
-
-
-<div class="acciones">
-<button class="btn-editar">✏️</button>
-<button class="btn-eliminar">🗑️</button>
- </div>
+    <div id="registros"></div>
+  </div>
 
 </div>
 
-    
-<div class="registro gasto">
-<div class="info-gasto">
-<span class="monto">$60000</span>
-<span class="categoria-texto">Comida</span>
-</div>
+<template id="plantilla-gasto">
+  <div class="registro">
+    <div class="info-gasto">
+      <span class="monto"></span>
+      <span class="categoria-texto"></span>
+    </div>
+    <div class="acciones">
+      <button class="btn-editar" title="Editar">✏️</button>
+      <button class="btn-eliminar" title="Eliminar">🗑️</button>
+    </div>
+  </div>
+</template>
 
-
-<div class="acciones">
-<button class="btn-editar">✏️</button>
-<button class="btn-eliminar">🗑️</button>
-</div>
-
-
-
-
-
-</div>
-</div>
-</div>
-
-    <script src="java.js"></script>
+<script src="java.js"></script>
 </body>
 </html>

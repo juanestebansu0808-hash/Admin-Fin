@@ -5,9 +5,9 @@
     --color-ingreso:rgba(255, 255, 255, 0.954);
     --color-gasto: rgb(4, 58, 254);
 
-     --bg-tarjeta: #5f6b0e;
-    --bg-registro: #307712;
-    --verde-exito: rgb(29, 153, 50);
+     --bg-tarjeta: hsl(234, 89%, 37%);
+    --bg-registro: #0a0a5f;
+    --verde-exito: rgb(12, 24, 150);
 }
 
 

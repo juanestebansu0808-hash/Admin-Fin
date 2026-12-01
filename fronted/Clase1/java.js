@@ -1,10 +1,25 @@
-const categoria = document.getElementById('Categoria')
+const categoria = document.getElementById('Categoria');
+const gastos = document.getElementById('registros');
+
 fetch('http://localhost:4000/api/categoria')
-.then(repuesta => repuesta.json())
-.then(datos =>{
- 
-    for(i=0; i< datos.length; i++){
-        categorias.innerHTML += `<option>${datos[i].nombre}</option>`
+  .then(respuesta => respuesta.json())
+  .then(datos => {
+    for (let i = 0; i < datos.length; i++) {
+      categoria.innerHTML += `<option value="${datos[i].id_categoria}">${datos[i].nombre}</option>`;
     }
-    })  
- 
+  });
+
+fetch('http://localhost:4000/api/gastos')
+  .then(respuesta => respuesta.json())
+  .then(datos => {
+    for (let i = 0; i < datos.length; i++) {
+      const clon = document.getElementById('plantilla-gasto').content.cloneNode(true);
+      
+      clon.querySelector('.monto').textContent = datos[i].monto;
+     
+      clon.querySelector('.categoria-texto').textContent = datos[i].nombre || datos[i].categoria;
+
+      gastos.appendChild(clon);
+    }
+  });
+
